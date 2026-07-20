@@ -1,0 +1,4 @@
+interface:
+  display_name: "X 回复资产化"
+  short_description: "把真实经验变成有信息增量的 X 回复和可沉淀内容资产"
+  default_prompt: "Use $x-reply-to-asset to turn this X post and my real experience into one useful reply and a reusable content asset."
